@@ -1,8 +1,8 @@
 [
   {
     "id": 1798004721527,
-    "entry_date": "2026-12-24",
-    "entry_time": "21:12:48",
+    "entry_date": "2026-12-23",
+    "entry_time": "21:10:37",
     "location": "GBS 6800 #16",
     "shift": "Night Shift",
     "loader_number": "HL-335",
@@ -23,16 +23,17 @@
     "dump_load": 41.25,
     "technique_load": 41.25,
     "total_load": 178.75,
-    "overall_score": "3.25",
-    "overall_rating": "Needs Improvement"
+    "overall_score": 3.25,
+    "overall_rating": "Needs Improvement",
+    "loading_units": 1,
+    "site": "Gold Bar"
   },
   {
     "id": 1797748088505,
-    "entry_date": "2026-12-20",
-    "entry_time": "22:28:08",
+    "entry_date": "2026-12-24",
+    "entry_time": "21:13:05",
     "location": "GBS",
     "shift": "Night Shift",
-    "site": "Gold Bar",
     "loader_number": "HL-349",
     "dig_score": 3,
     "dig_comments": "Starting drop cut",
